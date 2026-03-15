@@ -1,0 +1,7 @@
+Metadata-Version: 2.4
+Name: ml
+Version: 0.1.0
+Summary: Recommendation/ML package for the food planner
+Requires-Python: >=3.10
+Requires-Dist: sentence-transformers>=2.2.2
+Requires-Dist: numpy>=1.24
